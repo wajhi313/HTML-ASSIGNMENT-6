@@ -1,0 +1,54 @@
+table{
+    text-decoration-color: aliceblue;
+    /* border: 1px solid rgb(245, 0, 0); */
+      border-collapse: collapse;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: rgb(105, 104, 104);
+}
+
+h1{
+   display: flex;  
+    justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:50px;
+  padding: 0;
+  margin: 0;
+}
+
+td{
+    /* border: 1px solid rgb(1, 52, 160); */
+    height: 50px;
+    width: 50px;
+    box-shadow: 0.1px 0.1px 50px rgb(67, 67, 67);
+}
+
+tr:nth-child(odd) td:nth-child(odd) {
+    background-color: rgb(252, 241, 227);
+}
+
+tr:nth-child(odd) td:nth-child(even) {
+    background-color: rgb(114, 182, 110);
+}
+
+tr:nth-child(even) td:nth-child(odd){
+    background-color: rgb(114, 182, 110);
+}
+
+tr:nth-child(even) td:nth-child(even) {
+    background-color:  rgb(252, 241, 227) ;
+}
+
+td img{
+    width: 100%;
+    height: 100%;
+}
